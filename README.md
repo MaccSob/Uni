@@ -1,6 +1,6 @@
 # Wyszukiwanie słów kluczowych w wielu wątkach
 
-Prosty program stworzony na potrzeby zadanie z zajęć w Pythonie. Kilka wątków przeszukuje pliki `.txt` z folderu `teksty` i liczy, ile razy występują wybrane słowa. Kiedy któreś słowo dojdzie do limitu, wątki się zatrzymują i program wypisuje statystykę.
+Prosty program stworzony na potrzeby zadania z zajęć na studiach, w Pythonie. Kilka wątków przeszukuje pliki `.txt` z folderu `teksty` i liczy, ile razy występują wybrane słowa. Kiedy któreś słowo dojdzie do limitu, wątki się zatrzymują i program wypisuje statystykę.
 
 ## Co jest potrzebne
 
